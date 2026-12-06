@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  min-height: 100vh;
+  background: #0a0a0a;
+}
+
+body {
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  background: #0a0a0a;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.8rem;
+  letter-spacing: 3px;
+  color: #facc15;
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 36px;
+}
+
+input {
+  background: #1a1a1a;
+  border: 2px solid #333;
+  border-radius: 4px;
+  padding: 12px 16px;
+  color: #fff;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  transition: border-color 0.2s;
+  width: 100%;
+}
+
+input:focus {
+  outline: none;
+  border-color: #facc15;
+}
+
+input::placeholder {
+  color: #555;
+}
+
+button[type="submit"] {
+  background: #facc15;
+  color: #0a0a0a;
+  border: none;
+  border-radius: 4px;
+  padding: 13px;
+  font-weight: 800;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  width: 100%;
+}
+
+button[type="submit"]:hover {
+  background: #fde047;
+  transform: translateY(-1px);
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  max-width: 600px;
+}
+
+li {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 16px 20px;
+  border-left: 4px solid #facc15;
+}
+
+h2 {
+  font-weight: 800;
+  font-size: 15px;
+  color: #facc15;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+li p {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+
+li p:last-of-type {
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  margin-top: 6px;
+  margin-bottom: 10px;
+}
+
+.btn-editar {
+  background: transparent;
+  border: 1px solid #facc15;
+  color: #facc15;
+  font-size: 11px;
+  padding: 5px 12px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-right: 8px;
+  transition: background 0.15s;
+}
+
+.btn-deletar {
+  background: transparent;
+  border: 1px solid #ef4444;
+  color: #ef4444;
+  font-size: 11px;
+  padding: 5px 12px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: background 0.15s;
+}
+
+.btn-editar:hover { background: rgba(250,204,21,0.1); }
+.btn-deletar:hover { background: rgba(239,68,68,0.1); }
+
+.input-edit {
+  background: #111;
+  border: 2px solid #444;
+  border-radius: 4px;
+  padding: 8px 12px;
+  color: #fff;
+  font-size: 13px;
+  font-family: 'Inter', sans-serif;
+  width: 100%;
+  margin-bottom: 6px;
+  transition: border-color 0.2s;
+}
+.input-edit:focus { outline: none; border-color: #facc15; }
+
+.btn-salvar {
+  background: #facc15;
+  color: #0a0a0a;
+  border: none;
+  border-radius: 3px;
+  padding: 7px 16px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  margin-right: 8px;
+  transition: background 0.15s;
+}
+.btn-cancelar {
+  background: transparent;
+  border: 1px solid #555;
+  color: #888;
+  border-radius: 3px;
+  padding: 7px 16px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.btn-salvar:hover { background: #fde047; }
+.btn-cancelar:hover { background: rgba(255,255,255,0.05); color: #aaa; }
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
